@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <input id="user"><input id="pass" type="password">
+  <button onclick="validateLogin(user.value, pass.value)">Log in</button>
+  <script src="script.js"></script>
+  <script>
+    const cart = new Cart();
+    cart.addItem({ price: 10 });
+    document.title = formatPrice(cart.total());
+  </script>
+</body>
+</html>
