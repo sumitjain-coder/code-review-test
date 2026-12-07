@@ -1,7 +1,7 @@
 """Pricing helpers for the demo shop."""
 
 
-def apply_discount(price, percent):
+def apply_discount(price, percent, min_price):
     return price - (price * percent / 100)
 
 
