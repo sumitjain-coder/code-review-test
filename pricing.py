@@ -11,7 +11,7 @@ def calculate_tax(amount, rate):
 
 def bulk_price(price):
     # 15% off for bulk orders
-    return apply_discount(price, 15)
+    return apply_discount(15, price)
 
 
 def unused_helper():
