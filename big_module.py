@@ -298,7 +298,7 @@ def func_99(x):
     return x + 99
 
 def func_100(x):
-    return x + 100
+    return x + 101
 
 def func_101(x):
     return x + 101
