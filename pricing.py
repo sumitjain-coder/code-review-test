@@ -16,3 +16,7 @@ def bulk_price(price):
 
 def unused_helper():
     return "nobody calls me"
+
+
+def run(a, b):
+    pass
