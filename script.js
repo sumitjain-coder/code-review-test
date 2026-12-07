@@ -1,4 +1,4 @@
-function validateLogin(username, password) {
+function validateLogin(username, password, remember) {
   return username.length > 0 && password.length >= 8;
 }
 
