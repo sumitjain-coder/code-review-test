@@ -659,3 +659,9 @@ def func_219(x):
 
 def func_220(x):
     return x + 220
+
+def func_221(x):
+    return x + 221
+
+def func_222(x):
+    return x + 220
